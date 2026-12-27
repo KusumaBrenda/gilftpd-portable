@@ -62,3 +62,4 @@ Set a tight passive port range in the server options on day one and write it dow
 Gilftpd Portable is an independent FTP server tool for Windows. Windows is a trademark of Microsoft Corporation. File transfer behavior depends on network configuration, and the settings described here reflect one user's experience.
 
 <!-- m:dba42ac133 -->
+
